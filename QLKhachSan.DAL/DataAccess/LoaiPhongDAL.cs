@@ -14,7 +14,7 @@ public class LoaiPhongDAL : BaseDAL
         new SqlParameter("@TenLoai", lp.TenLoai),
         new SqlParameter("@SoNguoiToiDa", lp.SoNguoiToiDa),
         new SqlParameter("@GiaTheoDem", lp.GiaTheoDem),
-        new SqlParameter("@MoTa", lp.MoTa)));
+        new SqlParameter("@MoTa", (object?)lp.MoTa ?? DBNull.Value)));
     
     public void Sua(LoaiPhong lp) => ExecuteNonQuery("sp_LoaiPhong_Sua",
         new SqlParameter("@MaLoai", lp.MaLoai),

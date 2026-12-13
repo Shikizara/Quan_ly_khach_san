@@ -1,4 +1,6 @@
 ﻿using Microsoft.Data.SqlClient;
+using System.Data;
+
 namespace QLKhachSan.DAL.DataAccess;
 
 public abstract class BaseDAL
