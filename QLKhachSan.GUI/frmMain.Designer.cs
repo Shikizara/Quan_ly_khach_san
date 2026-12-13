@@ -79,7 +79,7 @@
             mnuPhong.Click += mnuChuaCo_Click;
             mnuDichVu.Name = "mnuDichVu";
             mnuDichVu.Text = "Dịch vụ";
-            mnuDichVu.Click += mnuChuaCo_Click;
+            mnuDichVu.Click += mnuDichVu_Click;
             mnuKhachHang.Name = "mnuKhachHang";
             mnuKhachHang.Text = "Khách hàng";
             mnuKhachHang.Click += mnuChuaCo_Click;
