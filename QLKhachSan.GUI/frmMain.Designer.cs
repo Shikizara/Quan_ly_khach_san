@@ -73,7 +73,7 @@
             mnuDanhMuc.Text = "Danh mục";
             mnuLoaiPhong.Name = "mnuLoaiPhong";
             mnuLoaiPhong.Text = "Loại phòng";
-            mnuLoaiPhong.Click += mnuChuaCo_Click;
+            mnuLoaiPhong.Click += mnuLoaiPhong_Click;
             mnuPhong.Name = "mnuPhong";
             mnuPhong.Text = "Phòng";
             mnuPhong.Click += mnuChuaCo_Click;
