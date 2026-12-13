@@ -1,4 +1,4 @@
-﻿namespace Hệ_thống_quản_lý_khách_sạn
+﻿namespace QLKhachSan.GUI
 {
     partial class Form1
     {
@@ -34,7 +34,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(974, 541);
+            ClientSize = new Size(916, 542);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);

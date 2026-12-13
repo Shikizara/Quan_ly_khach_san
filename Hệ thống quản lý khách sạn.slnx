@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="Hệ thống quản lý khách sạn/Hệ thống quản lý khách sạn.csproj" />
+  <Project Path="QLKhachSan.BUS/QLKhachSan.BUS.csproj" Id="37ec5db5-7914-4e72-8cb2-c25be65acd1e" />
+  <Project Path="QLKhachSan.DAL/QLKhachSan.DAL.csproj" Id="a2e3e95c-40d1-458b-8f5c-1fe2cdb6aafe" />
+  <Project Path="QLKhachSan.GUI/QLKhachSan.GUI.csproj" Id="6bf5af62-14cc-4f83-99ac-0e2605074b9d" />
 </Solution>

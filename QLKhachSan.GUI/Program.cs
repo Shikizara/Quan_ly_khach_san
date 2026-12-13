@@ -1,4 +1,4 @@
-namespace Hệ_thống_quản_lý_khách_sạn
+namespace QLKhachSan.GUI
 {
     internal static class Program
     {
