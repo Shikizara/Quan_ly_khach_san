@@ -1,7 +1,4 @@
 ﻿using Microsoft.Data.SqlClient;
-using System.Data;
-using System.Data.SqlClient;
-
 namespace QLKhachSan.DAL.DataAccess;
 
 public abstract class BaseDAL
@@ -22,7 +19,7 @@ public abstract class BaseDAL
         da.Fill(bang);
         return bang;
     }
-    protected void ExcuteNonQuery(string tenSP, params SqlParameter[] thamso)
+    protected void ExecuteNonQuery(string tenSP, params SqlParameter[] thamso)
     {
         using var conn = new SqlConnection(ChuoiKetNoi);
         using var cmd = new SqlCommand(tenSP, conn)
