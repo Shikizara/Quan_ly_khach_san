@@ -1,6 +1,6 @@
 ﻿namespace QLKhachSan.DAL.Entities;
 
-public abstract class BaseEntity
+public abstract class Phong : BaseEntity
 {
     public int MaPhong { get; set; }
     public string SoPhong { get; set; } = "";

@@ -1,26 +1,17 @@
 ﻿namespace QLKhachSan.DAL.Entities;
 
-public class TaiKhoan : BaseEntity
+public class DichVu : BaseEntity
 {
-    public string TenDangNhap { get; set; } = "";
-    public string MatKhauHash { get; set; } = "";
-    public string VaiTro { get; set; } = "Lễ tân";
-    public string TrangThai { get; set; } = true;
-    public int MaNV { get; set; }
-    public string HoTen { get; set; } = "";
-
-    public bool LaAdmin => VaiTro == "Admin";
+    public int MaDV { get; set; }
+    public string TenDV { get; set; } = "";
+    public string DonViTinh { get; set; } = "";
+    public decimal DonGia { get; set; }
 
     public override string? KiemTraHopLe()
     {
-        if (string.IsNullOrWhiteSpace(TenDangNhap))
-            return "Tên đăng nhập không được để trống.";
-        if (TenDangNhap.Contains(' ')) 
-            return "Tên đăng nhập không được chứa dấu cách.";
-        if (VaiTro != "Admin" && VaiTro != "Lễ tân")
-            return "Vai trò không hợp lệ.";
-        if (MaNV <= 0)
-            return "Chưa chọn nhân viên.";
+        if (string.IsNullOrWhiteSpace(TenDV)) return "Tên dịch vụ không được để trống.";
+        if (string.IsNullOrWhiteSpace(DonViTinh)) return "Đơn vị tính không được để trống.";
+        if (DonGia < 0) return "Đơn giá không được âm.";
         return null;
     }
 }
