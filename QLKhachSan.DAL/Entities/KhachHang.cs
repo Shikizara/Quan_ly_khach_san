@@ -3,7 +3,7 @@
 public class KhachHang : Nguoi
 {
     public int MaKH { get; set; }
-    public string Email { get; set; }
+    public string? Email { get; set; }
     public string? DiaChi { get; set; } 
     public string QuocTich { get; set; } = "Việt Nam";
     public override string? KiemTraHopLe()

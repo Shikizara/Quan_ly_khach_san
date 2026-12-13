@@ -1,6 +1,6 @@
 ﻿namespace QLKhachSan.DAL.Entities;
 
-    public abstract class Nguoi : BaseEntity
+public abstract class Nguoi : BaseEntity
 {
     public string HoTen { get; set; } = "";
     public string GioiTinh { get; set; } = "Nam";
@@ -12,7 +12,7 @@
         if (string.IsNullOrWhiteSpace(HoTen))
             return "Họ tên không được để trống.";
         if (GioiTinh != "Nam" && GioiTinh != "Nữ")
-            return "Giới tính phài là Nam hoặc Nữ.";
+            return "Giới tính phải là Nam hoặc Nữ.";
         if (string.IsNullOrWhiteSpace(CCCD))
             return "CCCD không được để trống.";
         if (string.IsNullOrWhiteSpace(SDT))
