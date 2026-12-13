@@ -12,7 +12,7 @@ public class HoaDon : BaseEntity
     public decimal TongTien { get; set; }
     public string PhuongThucTT { get; set; } = "Tiền mặt";
 
-    public static readonly string[] CacPhuongThuc = { N"Tiền mặt", N"Chuyển khoản", N"Thẻ" };
+    public static readonly string[] CacPhuongThuc = { "Tiền mặt", "Chuyển khoản", "Thẻ" };
 
     public override string? KiemTraHopLe()
     {
