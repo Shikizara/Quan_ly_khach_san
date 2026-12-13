@@ -2,16 +2,19 @@ namespace QLKhachSan.GUI
 {
     internal static class Program
     {
-        /// <summary>
-        ///  The main entry point for the application.
-        /// </summary>
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+
+            using (var dangNhap = new frmDangNhap())
+            {
+                // Đăng nhập thất bại hoặc bấm Thoát thì kết thúc chương trình
+                if (dangNhap.ShowDialog() != DialogResult.OK)
+                    return;
+            }
+
+            Application.Run(new Form1());   // tạm thời; bước sau đổi thành frmMain
         }
     }
 }
