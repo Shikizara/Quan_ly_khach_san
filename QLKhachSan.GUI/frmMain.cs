@@ -56,7 +56,8 @@ namespace QLKhachSan.GUI
 
         private void mnuDoiMatKhau_Click(object sender, EventArgs e)
         {
-            mnuChuaCo_Click(sender, e);   // bước 15 sẽ đổi thành: MoForm<frmDoiMatKhau>();
+            using var f = new frmDoiMatKhau();
+            f.ShowDialog(this);
         }
 
         private void mnuDangXuat_Click(object sender, EventArgs e)
