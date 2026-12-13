@@ -12,7 +12,7 @@ public class TaiKhoanDAL : BaseDAL
 
     public void Them(TaiKhoan tk) => ExecuteNonQuery("sp_TaiKhoan_Them",
         ThamSo("@TenDangNhap", tk.TenDangNhap),
-        ThamSo("@MatKhauHash", tk.MatKhauHush),
+        ThamSo("@MatKhauHash", tk.MatKhauHash),
         ThamSo("@VaiTro", tk.VaiTro),
         ThamSo("@MaNV", tk.MaNV));
 
