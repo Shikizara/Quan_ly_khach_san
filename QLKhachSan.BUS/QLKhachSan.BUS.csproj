@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\QLKhachSan.DAL\QLKhachSan.DAL.csproj" />
+  </ItemGroup>
+
 </Project>
