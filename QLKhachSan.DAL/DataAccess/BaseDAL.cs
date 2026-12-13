@@ -7,6 +7,9 @@ public abstract class BaseDAL
 {
     protected const string ChuoiKetNoi = 
     @"Server=(localdb)\MSSQLLocalDB;Database=QLKhachSan;Trusted_Connection=true;TrustServerCertificate=true;";
+    
+    protected static SqlParameter ThamSo(string ten, object? giaTri) =>
+        new SqlParameter(ten, giaTri ?? DBNull.Value);
 
     protected DataTable ExecuteQuery(string tenSP, params SqlParameter[] thamso)
     {
