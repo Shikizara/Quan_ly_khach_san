@@ -7,14 +7,21 @@ namespace QLKhachSan.GUI
         {
             ApplicationConfiguration.Initialize();
 
-            using (var dangNhap = new frmDangNhap())
+            // Lặp lại để sau khi Đăng xuất thì quay về màn hình đăng nhập
+            while (true)
             {
-                // Đăng nhập thất bại hoặc bấm Thoát thì kết thúc chương trình
-                if (dangNhap.ShowDialog() != DialogResult.OK)
-                    return;
-            }
+                using (var dangNhap = new frmDangNhap())
+                {
+                    if (dangNhap.ShowDialog() != DialogResult.OK)
+                        return;   // bấm Thoát ở màn hình đăng nhập
+                }
 
-            Application.Run(new Form1());   // tạm thời; bước sau đổi thành frmMain
+                using var main = new frmMain();
+                Application.Run(main);
+
+                if (!main.DangXuat)
+                    return;       // đóng form chính (không phải đăng xuất) thì thoát hẳn
+            }
         }
     }
 }
