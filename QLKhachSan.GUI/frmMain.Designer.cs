@@ -98,23 +98,23 @@
             mnuSoDoPhong.Click += mnuSoDoPhong_Click;
             mnuDatPhong.Name = "mnuDatPhong";
             mnuDatPhong.Text = "Đặt phòng";
-            mnuDatPhong.Click += mnuChuaCo_Click;
+            mnuDatPhong.Click += mnuDatPhong_Click;
             mnuNhanPhong.Name = "mnuNhanPhong";
             mnuNhanPhong.Text = "Nhận phòng";
-            mnuNhanPhong.Click += mnuChuaCo_Click;
+            mnuNhanPhong.Click += mnuNhanPhong_Click;
             mnuSuDungDichVu.Name = "mnuSuDungDichVu";
             mnuSuDungDichVu.Text = "Dịch vụ phòng";
-            mnuSuDungDichVu.Click += mnuChuaCo_Click;
+            mnuSuDungDichVu.Click += mnuSuDungDichVu_Click;
             mnuTraPhong.Name = "mnuTraPhong";
             mnuTraPhong.Text = "Trả phòng";
-            mnuTraPhong.Click += mnuChuaCo_Click;
+            mnuTraPhong.Click += mnuTraPhong_Click;
             mnuHoaDon.Name = "mnuHoaDon";
             mnuHoaDon.Text = "Hóa đơn";
-            mnuHoaDon.Click += mnuChuaCo_Click;
+            mnuHoaDon.Click += mnuHoaDon_Click;
             // mnuThongKe
             mnuThongKe.Name = "mnuThongKe";
             mnuThongKe.Text = "Thống kê";
-            mnuThongKe.Click += mnuChuaCo_Click;
+            mnuThongKe.Click += mnuThongKe_Click;
             // thanhTrangThai
             thanhTrangThai.ImageScalingSize = new Size(20, 20);
             thanhTrangThai.Items.AddRange(new ToolStripItem[] { lblNguoiDung, lblVaiTro, lblKhoangTrong, lblDongHo });

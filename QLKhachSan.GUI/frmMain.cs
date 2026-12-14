@@ -89,7 +89,12 @@ namespace QLKhachSan.GUI
         {
             MoForm<frmTaiKhoan>();
         }
-
+        private void mnuDatPhong_Click(object? sender, EventArgs e) => MoForm<frmDatPhong>();
+        private void mnuNhanPhong_Click(object? sender, EventArgs e) => MoForm<frmNhanPhong>();
+        private void mnuSuDungDichVu_Click(object? sender, EventArgs e) => MoForm<frmSuDungDichVu>();
+        private void mnuTraPhong_Click(object? sender, EventArgs e) => MoForm<frmTraPhong>();
+        private void mnuHoaDon_Click(object? sender, EventArgs e) => MoForm<frmHoaDon>();
+        private void mnuThongKe_Click(object? sender, EventArgs e) => MoForm<frmThongKe>();
         private void mnuSoDoPhong_Click(object? sender, EventArgs e) => MoForm<frmSoDoPhong>();
 
         private void mnuDangXuat_Click(object sender, EventArgs e)
