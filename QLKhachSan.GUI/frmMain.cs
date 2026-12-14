@@ -70,6 +70,11 @@ namespace QLKhachSan.GUI
             MoForm<frmDichVu>();
         }
 
+        private void mnuPhong_Click(object sender, EventArgs e)
+        {
+            MoForm<frmPhong>();
+        }
+
         private void mnuDangXuat_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show("Bạn có chắc muốn đăng xuất?", "Xác nhận",
