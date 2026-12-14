@@ -82,13 +82,13 @@
             mnuDichVu.Click += mnuDichVu_Click;
             mnuKhachHang.Name = "mnuKhachHang";
             mnuKhachHang.Text = "Khách hàng";
-            mnuKhachHang.Click += mnuChuaCo_Click;
+            mnuKhachHang.Click += mnuKhachHang_Click;
             mnuNhanVien.Name = "mnuNhanVien";
             mnuNhanVien.Text = "Nhân viên";
-            mnuNhanVien.Click += mnuChuaCo_Click;
+            mnuNhanVien.Click += mnuNhanVien_Click;
             mnuTaiKhoan.Name = "mnuTaiKhoan";
             mnuTaiKhoan.Text = "Tài khoản";
-            mnuTaiKhoan.Click += mnuChuaCo_Click;
+            mnuTaiKhoan.Click += mnuTaiKhoan_Click;
             // mnuNghiepVu
             mnuNghiepVu.DropDownItems.AddRange(new ToolStripItem[] { mnuSoDoPhong, mnuDatPhong, mnuNhanPhong, mnuSuDungDichVu, mnuTraPhong, mnuHoaDon });
             mnuNghiepVu.Name = "mnuNghiepVu";
