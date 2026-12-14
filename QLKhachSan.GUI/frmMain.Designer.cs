@@ -95,7 +95,7 @@
             mnuNghiepVu.Text = "Nghiệp vụ";
             mnuSoDoPhong.Name = "mnuSoDoPhong";
             mnuSoDoPhong.Text = "Sơ đồ phòng";
-            mnuSoDoPhong.Click += mnuChuaCo_Click;
+            mnuSoDoPhong.Click += mnuSoDoPhong_Click;
             mnuDatPhong.Name = "mnuDatPhong";
             mnuDatPhong.Text = "Đặt phòng";
             mnuDatPhong.Click += mnuChuaCo_Click;

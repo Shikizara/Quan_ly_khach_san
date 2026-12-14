@@ -90,6 +90,8 @@ namespace QLKhachSan.GUI
             MoForm<frmTaiKhoan>();
         }
 
+        private void mnuSoDoPhong_Click(object? sender, EventArgs e) => MoForm<frmSoDoPhong>();
+
         private void mnuDangXuat_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show("Bạn có chắc muốn đăng xuất?", "Xác nhận",
