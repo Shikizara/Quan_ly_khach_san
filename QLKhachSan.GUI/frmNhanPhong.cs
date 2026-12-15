@@ -171,21 +171,4 @@ namespace QLKhachSan.GUI
         private static void BaoLoi(Exception ex)
             => MessageBox.Show(ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
     }
-}using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
-using System.Windows.Forms;
-
-namespace QLKhachSan.GUI
-{
-    public partial class frmNhanPhong : Form
-    {
-        public frmNhanPhong()
-        {
-            InitializeComponent();
-        }
-    }
 }
