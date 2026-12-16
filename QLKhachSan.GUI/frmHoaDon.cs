@@ -70,6 +70,19 @@ namespace QLKhachSan.GUI
             if (e.RowIndex >= 0) InDongDangChon();
         }
 
+        // Mở báo cáo RDLC (frmBaoCaoHoaDon) của hóa đơn đang chọn
+        private void btnBaoCao_Click(object sender, EventArgs e)
+        {
+            if (dgvHoaDon.CurrentRow == null)
+            {
+                MessageBox.Show("Hãy chọn hóa đơn cần xem báo cáo.", "Thông báo");
+                return;
+            }
+            int maHD = Convert.ToInt32(dgvHoaDon.CurrentRow.Cells["MaHD"].Value);
+            using var f = new frmBaoCaoHoaDon(maHD);
+            f.ShowDialog();
+        }
+
         private void btnXuatExcel_Click(object sender, EventArgs e)
         {
             if (dgvHoaDon.DataSource is not DataTable bang) return;
