@@ -25,6 +25,7 @@
             btnTim = new Button();
             btnIn = new Button();
             btnXuatExcel = new Button();
+            btnBaoCao = new Button();
             dgvHoaDon = new DataGridView();
             lblTong = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvHoaDon).BeginInit();
@@ -87,10 +88,18 @@
             btnXuatExcel.TabIndex = 5;
             btnXuatExcel.UseVisualStyleBackColor = true;
             btnXuatExcel.Click += btnXuatExcel_Click;
+            // btnBaoCao
+            btnBaoCao.Name = "btnBaoCao";
+            btnBaoCao.Location = new Point(1045, 11);
+            btnBaoCao.Size = new Size(95, 30);
+            btnBaoCao.Text = "Báo cáo";
+            btnBaoCao.TabIndex = 7;
+            btnBaoCao.UseVisualStyleBackColor = true;
+            btnBaoCao.Click += btnBaoCao_Click;
             // dgvHoaDon
             dgvHoaDon.Name = "dgvHoaDon";
             dgvHoaDon.Location = new Point(12, 52);
-            dgvHoaDon.Size = new Size(1024, 500);
+            dgvHoaDon.Size = new Size(1128, 500);
             dgvHoaDon.TabIndex = 6;
             dgvHoaDon.AllowUserToAddRows = false;
             dgvHoaDon.AllowUserToDeleteRows = false;
@@ -110,9 +119,10 @@
             // frmHoaDon
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1050, 600);
+            ClientSize = new Size(1152, 600);
             Controls.Add(lblTong);
             Controls.Add(dgvHoaDon);
+            Controls.Add(btnBaoCao);
             Controls.Add(btnXuatExcel);
             Controls.Add(btnIn);
             Controls.Add(btnTim);
@@ -139,6 +149,7 @@
         private Button btnTim;
         private Button btnIn;
         private Button btnXuatExcel;
+        private Button btnBaoCao;
         private DataGridView dgvHoaDon;
         private Label lblTong;
     }
