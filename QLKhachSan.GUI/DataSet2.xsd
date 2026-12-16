@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet2" targetNamespace="http://tempuri.org/DataSet2.xsd" xmlns:mstns="http://tempuri.org/DataSet2.xsd" xmlns="http://tempuri.org/DataSet2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSet2" msprop:Generator_DataSetName="DataSet2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ThongTin" msprop:Generator_RowEvHandlerName="ThongTinRowChangeEventHandler" msprop:Generator_RowDeletedName="ThongTinRowDeleted" msprop:Generator_RowDeletingName="ThongTinRowDeleting" msprop:Generator_RowEvArgName="ThongTinRowChangeEvent" msprop:Generator_TablePropName="ThongTin" msprop:Generator_RowChangedName="ThongTinRowChanged" msprop:Generator_RowChangingName="ThongTinRowChanging" msprop:Generator_TableClassName="ThongTinDataTable" msprop:Generator_RowClassName="ThongTinRow" msprop:Generator_TableVarName="tableThongTin" msprop:Generator_UserTableName="ThongTin">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaHD" msprop:Generator_ColumnPropNameInRow="MaHD" msprop:Generator_ColumnPropNameInTable="MaHDColumn" msprop:Generator_ColumnVarNameInTable="columnMaHD" msprop:Generator_UserColumnName="MaHD" type="xs:int" minOccurs="0" />
+              <xs:element name="NgayLap" msprop:Generator_ColumnPropNameInRow="NgayLap" msprop:Generator_ColumnPropNameInTable="NgayLapColumn" msprop:Generator_ColumnVarNameInTable="columnNgayLap" msprop:Generator_UserColumnName="NgayLap" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="MaDP" msprop:Generator_ColumnPropNameInRow="MaDP" msprop:Generator_ColumnPropNameInTable="MaDPColumn" msprop:Generator_ColumnVarNameInTable="columnMaDP" msprop:Generator_UserColumnName="MaDP" type="xs:int" minOccurs="0" />
+              <xs:element name="TenKhach" msprop:Generator_ColumnPropNameInRow="TenKhach" msprop:Generator_ColumnPropNameInTable="TenKhachColumn" msprop:Generator_ColumnVarNameInTable="columnTenKhach" msprop:Generator_UserColumnName="TenKhach" type="xs:string" minOccurs="0" />
+              <xs:element name="CCCD" msprop:Generator_ColumnPropNameInRow="CCCD" msprop:Generator_ColumnPropNameInTable="CCCDColumn" msprop:Generator_ColumnVarNameInTable="columnCCCD" msprop:Generator_UserColumnName="CCCD" type="xs:string" minOccurs="0" />
+              <xs:element name="SDT" msprop:Generator_ColumnPropNameInRow="SDT" msprop:Generator_ColumnPropNameInTable="SDTColumn" msprop:Generator_ColumnVarNameInTable="columnSDT" msprop:Generator_UserColumnName="SDT" type="xs:string" minOccurs="0" />
+              <xs:element name="DiaChi" msprop:Generator_ColumnPropNameInRow="DiaChi" msprop:Generator_ColumnPropNameInTable="DiaChiColumn" msprop:Generator_ColumnVarNameInTable="columnDiaChi" msprop:Generator_UserColumnName="DiaChi" type="xs:string" minOccurs="0" />
+              <xs:element name="NhanVienLap" msprop:Generator_ColumnPropNameInRow="NhanVienLap" msprop:Generator_ColumnPropNameInTable="NhanVienLapColumn" msprop:Generator_ColumnVarNameInTable="columnNhanVienLap" msprop:Generator_UserColumnName="NhanVienLap" type="xs:string" minOccurs="0" />
+              <xs:element name="TienPhong" msprop:Generator_ColumnPropNameInRow="TienPhong" msprop:Generator_ColumnPropNameInTable="TienPhongColumn" msprop:Generator_ColumnVarNameInTable="columnTienPhong" msprop:Generator_UserColumnName="TienPhong" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TienDichVu" msprop:Generator_ColumnPropNameInRow="TienDichVu" msprop:Generator_ColumnPropNameInTable="TienDichVuColumn" msprop:Generator_ColumnVarNameInTable="columnTienDichVu" msprop:Generator_UserColumnName="TienDichVu" type="xs:decimal" minOccurs="0" />
+              <xs:element name="GiamGia" msprop:Generator_ColumnPropNameInRow="GiamGia" msprop:Generator_ColumnPropNameInTable="GiamGiaColumn" msprop:Generator_ColumnVarNameInTable="columnGiamGia" msprop:Generator_UserColumnName="GiamGia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TongTien" msprop:Generator_ColumnPropNameInRow="TongTien" msprop:Generator_ColumnPropNameInTable="TongTienColumn" msprop:Generator_ColumnVarNameInTable="columnTongTien" msprop:Generator_UserColumnName="TongTien" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TienCoc" msprop:Generator_ColumnPropNameInRow="TienCoc" msprop:Generator_ColumnPropNameInTable="TienCocColumn" msprop:Generator_ColumnVarNameInTable="columnTienCoc" msprop:Generator_UserColumnName="TienCoc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ConPhaiTra" msprop:Generator_ColumnPropNameInRow="ConPhaiTra" msprop:Generator_ColumnPropNameInTable="ConPhaiTraColumn" msprop:Generator_ColumnVarNameInTable="columnConPhaiTra" msprop:Generator_UserColumnName="ConPhaiTra" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PhuongThucTT" msprop:Generator_ColumnPropNameInRow="PhuongThucTT" msprop:Generator_ColumnPropNameInTable="PhuongThucTTColumn" msprop:Generator_ColumnVarNameInTable="columnPhuongThucTT" msprop:Generator_UserColumnName="PhuongThucTT" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
